@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+
+    <script>
+        const inputElement = document.querySelector('input')
+        const span = document.querySelector('h2 span')
+
+        const callApi = function(e){
+            console.log('Calling API',e.target.value)
+        }
+        inputElement.addEventListener('input',throttle(callApi),3000)
+
+        const updateEventListener('mousemove',()=>{
+            updateNumber()
+        })
+
+        function throttle(func,delay=1000){
+            let timerId = null
+            return(...args)=>{
+                if(timer) return
+                
+            }
+        }
+    </script>
+</body>
+</html>

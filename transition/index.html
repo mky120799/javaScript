@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rotate XYZ Demo</title>
+  <style>
+    body {
+      perspective: 800px; /* 👁️ Adds 3D depth */
+      background: #f3f3f3;
+    }
+
+    .card {
+      width: 100px;
+      height: 100px;
+      background-color: #000;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      transform: translate(150px, 150px) rotateX(0deg) rotateY(0deg) rotateZ(0deg);
+      transition: transform 1s ease-in-out;
+    }
+
+    .card:hover {
+      /* 👇 Rotating in all directions */
+      transform: translate(150px, 150px) rotateX(180deg) rotateY(180deg) rotateZ(180deg);
+    }
+  </style>
+</head>
+<body>
+  <div class="card">card</div>
+</body>
+</html>
+
+

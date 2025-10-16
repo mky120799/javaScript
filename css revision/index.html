@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<style>
+.scene {
+  width: 200px;
+  height: 250px;
+  perspective: 800px; /* 👁️ Adds depth — lets you see Z-direction */
+}
+
+.card {
+  width: 100%;
+  height: 100%;
+  position: relative;
+  transform-style: preserve-3d; /* 👇 Keep front & back in same 3D space */
+  transition: transform 0.8s;
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  backface-visibility: hidden; /* 🪞 Hides the mirror side when rotated */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: white;
+  border-radius: 10px;
+}
+
+.card-front {
+  background: royalblue;
+}
+
+.card-back {
+  background: tomato;
+transform: rotateY(180deg);/* Flips backside 180° in Y-axis */
+}
+
+/* 🌀 Flip effect when hovering */
+.scene:hover .card {
+  transform: rotateY(180deg);
+}
+</style>
+
+<body>
+    <div class="scene">
+        <div class="card">
+            <div class="card-front">FRONT</div>
+            <div class="card-back">BACK</div>
+        </div>
+    </div>
+</body>
+
+</html>
